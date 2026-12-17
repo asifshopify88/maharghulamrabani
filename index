@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مہر غلام ربانی کاٹھیا | آفیشل ویب سائٹ</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== ہیڈر ===== -->
+<header class="header">
+  <div class="container hdr-inner">
+    <div class="logo">
+      <span class="logo-name">مہر غلام ربانی کاٹھیا</span>
+      <span class="logo-sub">آفیشل ویب سائٹ</span>
+    </div>
+    <nav class="nav" id="nav">
+      <a href="#home" class="nav-link active">صفحۂ اول</a>
+      <a href="#political-journey" class="nav-link">سیاسی سفر</a>
+      <a href="#family" class="nav-link">خاندانی پس منظر</a>
+      <a href="#activities" class="nav-link">سیاسی سرگرمیاں</a>
+      <a href="#agriculture" class="nav-link">زرعی اراضی</a>
+      <a href="#business" class="nav-link">کاروباری شخصیت</a>
+      <a href="#social" class="nav-link">سماجی شخصیت</a>
+      <a href="#news" class="nav-link">خبریں</a>
+      <a href="#gallery" class="nav-link">تصاویر و ویڈیوز</a>
+      <a href="#contact" class="nav-link">رابطہ کریں</a>
+    </nav>
+    <a href="#contact" class="btn btn-primary hdr-btn">رابطہ کریں</a>
+    <button class="hamburger" id="hamburger">☰</button>
+  </div>
+</header>
+
+<!-- ===== صفحہ 1: ہوم پیج ===== -->
+<section id="home" class="page-section active">
+  <div class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="badge">PP-250 اوچ شریف</span>
+        <h1>مہر غلام ربانی کاٹھیا</h1>
+        <h2>سابق ٹکٹ ہولڈر جمعیت علماء اسلام</h2>
+        <h3>MPA برائے حلقہ پی پی 250 اوچ شریف</h3>
+        <p>عوامی خدمت، علاقائی ترقی اور زرعی و سماجی سرگرمیوں کے لیے پرعزم ایک باوقار شخصیت۔</p>
+        <div class="btns">
+          <a href="#political-journey" class="btn btn-primary">سیاسی سفر دیکھیں</a>
+          <a href="#contact" class="btn btn-outline">رابطہ کریں</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="hero.png" alt="مہر غلام ربانی کاٹھیا">
+      </div>
+    </div>
+  </div>
+
+  <!-- مختصر تعارف -->
+  <div class="section">
+    <div class="container">
+      <h2 class="sec-title">مختصر تعارف</h2>
+      <div class="grid3">
+        <div class="card"><div class="ic">🏛️</div><h3>سیاسی شناخت</h3><p>سابق ٹکٹ ہولڈر جمعیت علماء اسلام — PP-250 اوچ شریف۔</p></div>
+        <div class="card"><div class="ic">💼</div><h3>کاروباری شناخت</h3><p>کاروباری منصوبوں میں فعال کردار اور اقتصادی سرگرمیاں۔</p></div>
+        <div class="card"><div class="ic">🤝</div><h3>سماجی شناخت</h3><p>عوامی خدمت اور فلاحی سرگرمیوں میں مسلسل شمولیت۔</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- سیاسی سفر -->
+  <div class="section light">
+    <div class="container">
+      <h2 class="sec-title">سیاسی سفر کا آغاز</h2>
+      <p class="sec-desc">سیاست میں شمولیت سے PP-250 اوچ شریف انتخابی سفر تک</p>
+      <div class="timeline">
+        <div class="tl-item"><b>شمولیت کا آغاز</b><span>سیاسی دلچسپی اور پس منظر</span></div>
+        <div class="tl-item"><b>عوامی رابطے</b><span>علاقائی ملاقاتیں</span></div>
+        <div class="tl-item"><b>سیاسی اجلاس</b><span>اجتماعات سے خطاب</span></div>
+        <div class="tl-item"><b>PP-250 سفر</b><span>انتخابی مہم — اوچ شریف</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- زرعی سیکشن -->
+  <div class="section agri">
+    <div class="container">
+      <h2 class="sec-title">زرعی اراضی اور فارم ہاؤس</h2>
+      <p class="sec-desc">تقریباً 150 ایکڑ زرعی اراضی اور جدید فارم ہاؤس</p>
+      <div class="grid3">
+        <div class="agri-box"><b>150 ایکڑ</b><span>زرعی اراضی</span></div>
+        <div class="agri-box"><b>فارم ہاؤس</b><span>جدید سہولیات</span></div>
+        <div class="agri-box"><b>کاشت کاری</b><span>فصلیں اور زرعی منصوبے</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- تازہ سرگرمیاں -->
+  <div class="section">
+    <div class="container">
+      <h2 class="sec-title">تازہ سیاسی و عوامی سرگرمیاں</h2>
+      <div class="grid3">
+        <div class="act-card"><img src="activity1.jpg" alt="عوامی ملاقات"><div class="act-body"><span class="act-tag">عوامی ملاقات</span><h3>عوامی ملاقات</h3><p>علاقے کے نوجوانوں سے ملاقات اور رابطہ۔</p></div></div>
+        <div class="act-card"><img src="activity2.jpg" alt="سیاسی اجتماع"><div class="act-body"><span class="act-tag">سیاسی اجتماع</span><h3>سیاسی اجتماع سے خطاب</h3><p>عوامی اجتماع سے پرجوش خطاب۔</p></div></div>
+        <div class="act-card"><img src="activity3.jpg" alt="علاقائی دورہ"><div class="act-body"><span class="act-tag">علاقائی دورہ</span><h3>علاقائی دورہ</h3><p>مقامی افراد سے ملاقات۔</p></div></div>
+      </div>
+      <div class="center-btn"><a href="#activities" class="btn btn-primary">تمام سرگرمیاں دیکھیں</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== صفحہ 2: سیاسی سفر کا آغاز ===== -->
+<section id="political-journey" class="page-section">
+  <div class="banner">
+    <div class="container"><h1>سیاسی سفر کا آغاز</h1><p>سیاست میں شمولیت، عوامی رابطے اور PP-250 انتخابی مہم</p></div>
+  </div>
+  <div class="section">
+    <div class="container">
+      <h2 class="sec-title">سیاسی سفر کی کہانی</h2>
+      <div class="grid3">
+        <div class="card"><h3>شمولیت کا آغاز</h3><p>سیاسی دلچسپی اور پس منظر سے سفر کا آغاز کیا گیا۔</p></div>
+        <div class="card"><h3>عوامی رابطے</h3><p>علاقائی عوام سے ملاقاتیں اور مسائل پر توجہ۔</p></div>
+        <div class="card"><h3>سیاسی اجلاس</h3><p>اجتماعات سے خطاب اور سیاسی پیغام کی ترسیل۔</p></div>
+      </div>
+      <h2 class="sec-title" style="margin-top:40px">PP-250 اوچ شریف انتخابی سفر</h2>
+      <div class="grid3">
+        <div class="card"><div class="ic">🗳️</div><h3>انتخابی مہم</h3><p>حلقہ PP-250 اوچ شریف میں انتخابی سرگرمیاں۔</p></div>
+        <div class="card"><div class="ic">🤝</div><h3>عوامی اعتماد</h3><p>عوام کے اعتماد اور حمایت کے لیے مسلسل رابطہ۔</p></div>
+        <div class="card"><div class="ic">🏛️</div><h3>جمعیت علماء اسلام</h3><p>سابق ٹکٹ ہولڈر جمعیت علماء اسلام کے طور پر خدمات۔</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== صفحہ 3: خاندانی پس منظر ===== -->
+<section id="family" class="page-section">
+  <div class="banner">
+    <div class="container"><h1>خاندانی پس منظر</h1><p>روایات، وقار اور سماجی کردار</p></div>
+  </div>
+  <div class="section">
+    <div class="container">
+      <h2 class="sec-title">خاندانی تعارف</h2>
+      <div class="grid3">
+        <div class="card"><h3>خاندانی تاریخ</h3><p>خاندان کی روایات اور تاریخی پس منظر۔</p></div>
+        <div class="card"><h3>خاندانی روایات</h3><p>روایتی وقار اور سماجی اقدار۔</p></div>
+        <div class="card"><h3>سماجی کردار</h3><p>علاقے میں خاندان کا سماجی کردار۔</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== صفحہ 4: سیاسی سرگرمیاں ===== -->
+<section id="activities" class="page-section">
+  <div class="banner">
+    <div class="container"><h1>سیاسی سرگرمیاں</h1><p>عوامی ملاقاتیں، سیاسی اجلاس اور انتخابی سرگرمیاں</p></div>
+  </div>
+  <div class="section">
+    <div class="container">
+      <h2 class="sec-title">تازہ سرگرمیاں</h2>
+      <div class="grid3">
+        <div class="act-card"><img src="activity1.jpg" alt="عوامی ملاقات" style="height:280px"><div class="act-body"><span class="act-tag">عوامی ملاقات</span><h3>عوامی ملاقات</h3><p>علاقے کے نوجوانوں سے ملاقات اور عوامی رابطہ۔</p><p class="meta">📅 تاریخ: [Placeholder] &nbsp; 📍 مقام: [Placeholder]</p></div></div>
+        <div class="act-card"><img src="activity2.jpg" alt="سیاسی اجتماع" style="height:280px"><div class="act-body"><span class="act-tag">سیاسی اجتماع</span><h3>سیاسی اجتماع سے خطاب</h3><p>عوامی اجتماع سے پرجوش خطاب اور پیغام۔</p><p class="meta">📅 تاریخ: [Placeholder] &nbsp; 📍 مقام: [Placeholder]</p></div></div>
+        <div class="act-card"><img src="activity3.jpg" alt="علاقائی دورہ" style="height:280px"><div class="act-body"><span class="act-tag">علاقائی دورہ</span><h3>علاقائی دورہ و عوامی رابطہ</h3><p>مقامی افراد سے ملاقات اور علاقائی سرگرمیاں۔</p><p class="meta">📅 تاریخ: [Placeholder] &nbsp; 📍 مقام: [Placeholder]</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== صفحہ 5: زرعی اراضی اور فارم ہاؤس ===== -->
+<section id="agriculture" class="page-section">
+  <div class="banner">
+    <div class="container"><h1>زرعی اراضی اور فارم ہاؤس</h1><p>تقریباً 150 ایکڑ زرعی اراضی اور جدید فارم ہاؤس</p></div>
+  </div>
+  <div class="section agri">
+    <div class="container">
+      <h2 class="sec-title">زرعی تفصیلات</h2>
+      <div class="grid3">
+        <div class="agri-box"><b>150 ایکڑ</b><span>زرعی اراضی</span></div>
+        <div class="agri-box"><b>فارم ہاؤس</b><span>جدید سہولیات</span></div>
+        <div class="agri-box"><b>فصلیں</b><span>کاشت کاری اور زرعی منصوبے</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== صفحہ 6: کاروباری شخصیت ===== -->
+<section id="business" class="page-section">
+  <div class="banner">
+    <div class="container"><h1>کاروباری شخصیت</h1><p>کاروباری سفر اور اقتصادی سرگرمیاں</p></div>
+  </div>
+  <div class="section">
+    <div class="container">
+      <h2 class="sec-title">کاروباری سرگرمیاں</h2>
+      <div class="grid3">
+        <div class="card"><h3>کاروباری سفر</h3><p>کاروباری منصوبوں اور اقدامات کا سفر۔</p></div>
+        <div class="card"><h3>منصوبے</h3><p>مختلف کاروباری منصوبوں میں شمولیت۔</p></div>
+        <div class="card"><h3>مستقبل کے منصوبے</h3><p>مزید اقتصادی ترقی کے منصوبے۔</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== صفحہ 7: سماجی شخصیت ===== -->
+<section id="social" class="page-section">
+  <div class="banner">
+    <div class="container"><h1>سماجی شخصیت</h1><p>عوامی خدمت اور فلاحی سرگرمیاں</p></div>
+  </div>
+  <div class="section">
+    <div class="container">
+      <h2 class="sec-title">سماجی خدمات</h2>
+      <div class="grid3">
+        <div class="card"><h3>عوامی خدمت</h3><p>علاقے کے عوام کی خدمت کے لیے کوشاں۔</p></div>
+        <div class="card"><h3>فلاحی کام</h3><p>فلاحی سرگرمیوں میں فعال کردار۔</p></div>
+        <div class="card"><h3>کمیونٹی رابطہ</h3><p>عوام سے براہ راست رابطہ اور تعاون۔</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== صفحہ 8: خبریں اور مضامین ===== -->
+<section id="news" class="page-section">
+  <div class="banner">
+    <div class="container"><h1>خبریں اور مضامین</h1><p>تازہ اپ ڈیٹس، بیانات اور پریس ریلیز</p></div>
+  </div>
+  <div class="section">
+    <div class="container">
+      <h2 class="sec-title">تازہ خبریں</h2>
+      <div class="grid3">
+        <div class="card"><span class="act-tag">سیاسی خبر</span><h3>سیاسی سرگرمیاں جاری</h3><p>علاقے میں مسلسل عوامی رابطے اور سیاسی سرگرمیاں۔</p><p class="meta">📅 تاریخ: [Placeholder]</p></div>
+        <div class="card"><span class="act-tag">عوامی سرگرمیاں</span><h3>عوامی ملاقاتیں</h3><p>مقامی افراد سے ملاقاتیں اور مسائل کا جائزہ۔</p><p class="meta">📅 تاریخ: [Placeholder]</p></div>
+        <div class="card"><span class="act-tag">بیان</span><h3>اہم بیان</h3><p>عوامی اہمیت کے معاملات پر بیان۔</p><p class="meta">📅 تاریخ: [Placeholder]</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== صفحہ 9: تصاویر اور ویڈیوز ===== -->
+<section id="gallery" class="page-section">
+  <div class="banner">
+    <div class="container"><h1>تصاویر اور ویڈیوز</h1><p>سیاسی، عوامی اور سماجی سرگرمیوں کی جھلکیاں</p></div>
+  </div>
+  <div class="section">
+    <div class="container">
+      <h2 class="sec-title">تصاویر کی گیلری</h2>
+      <div class="grid3">
+        <div class="act-card"><img src="activity1.jpg" alt="عوامی ملاقات"><div class="act-body"><h3>عوامی ملاقات</h3></div></div>
+        <div class="act-card"><img src="activity2.jpg" alt="سیاسی اجتماع"><div class="act-body"><h3>سیاسی اجتماع</h3></div></div>
+        <div class="act-card"><img src="activity3.jpg" alt="علاقائی دورہ"><div class="act-body"><h3>علاقائی دورہ</h3></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== صفحہ 10: رابطہ کریں ===== -->
+<section id="contact" class="page-section">
+  <div class="banner">
+    <div class="container"><h1>رابطہ کریں</h1><p>ہم سے رابطہ کرنے کے لیے فارم پُر کریں</p></div>
+  </div>
+  <div class="section light">
+    <div class="container">
+      <div class="contact-grid">
+        <form class="contact-form" id="contactForm">
+          <input type="text" placeholder="نام" required>
+          <input type="tel" placeholder="فون نمبر" required>
+          <input type="email" placeholder="ای میل">
+          <textarea rows="4" placeholder="پیغام"></textarea>
+          <button type="submit" class="btn btn-primary">پیغام بھیجیں</button>
+        </form>
+        <div class="info-box">
+          <p>📞 فون: [Placeholder]</p>
+          <p>💬 واٹس ایپ: [Placeholder]</p>
+          <p>✉️ ای میل: [Placeholder]</p>
+          <p>📍 مقام: [Placeholder]</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== فوٹر ===== -->
+<footer class="footer">
+  <div class="container ftr-grid">
+    <div><h4>مہر غلام ربانی کاٹھیا</h4><p>سیاسی، کاروباری اور سماجی شخصیت کی آفیشل ویب سائٹ۔</p></div>
+    <div><h4>اہم روابط</h4><ul><li><a href="#home">صفحۂ اول</a></li><li><a href="#political-journey">سیاسی سفر</a></li><li><a href="#activities">سیاسی سرگرمیاں</a></li><li><a href="#agriculture">زرعی اراضی</a></li><li><a href="#contact">رابطہ کریں</a></li></ul></div>
+    <div><h4>سوشل میڈیا</h4><ul><li><a href="#">فیس بک</a></li><li><a href="#">یوٹیوب</a></li><li><a href="#">انسٹاگرام</a></li></ul></div>
+  </div>
+  <div class="ftr-bot"><p>© 2026 مہر غلام ربانی کاٹھیا — تمام حقوق محفوظ ہیں۔</p></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
